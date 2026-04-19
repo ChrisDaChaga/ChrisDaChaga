@@ -13,7 +13,7 @@ Full Stack Developer | Software Development
 </div>
  
 - 👨‍💻 I'm currently working as a full stack developer. Feel free to visit my LinkedIn profile for more details.
-- 📖 Currently improving my skills in Java, PHP, JavaScript, and Python.
+- 📖 Currently improving my skills in Java, PHP, JavaScript,Angular and Python.
 
 
 ##
